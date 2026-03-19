@@ -1,8 +1,8 @@
 class Genesisai < Formula
   desc "Genesis AI — Install AI skills into your projects from the CLI"
-  homepage "https://skills.villaextechnologies.com"
-  url "https://github.com/villaextech/homebrew-genesis/releases/download/v1.0.1/genesisai-1.0.1.tar.gz"
-  sha256 "12a4e93afddc40a59db4b6857577db891e3d7b20dd5d4ca8a105bcca8e8d10cd"
+  homepage "https://genesisai.villaextechnologies.com"
+  url "https://github.com/villaextech/homebrew-genesis/releases/download/v1.1.0/genesisai-1.1.0.tar.gz"
+  sha256 "3ee69ad24f38c6daf0bbb035482aff22197df3315df3835b3893aa3a164f9a3a"
   license "MIT"
 
   depends_on "node"
@@ -13,6 +13,6 @@ class Genesisai < Formula
   end
 
   test do
-    assert_match "genesisai", shell_output("#{bin}/genesisai --version")
+    assert_match version.to_s, shell_output("#{bin}/genesisai --version")
   end
 end
